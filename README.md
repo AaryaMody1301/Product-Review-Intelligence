@@ -1,4 +1,4 @@
-# Sentiment Analysis for Product Reviews
+# Product Review Intelligence
 
 An evidence-first Streamlit NLP application for training and using classical product-review sentiment models with explicit label, evaluation, inference, and artifact-security contracts.
 
@@ -75,8 +75,8 @@ The v1 application does not expose pickle/joblib model loading. When a preferred
 Python 3.11+ is required.
 
 ```bash
-git clone https://github.com/AaryaMody1301/Sentiment-Analysis-for-Product-Reviews.git
-cd Sentiment-Analysis-for-Product-Reviews
+git clone https://github.com/AaryaMody1301/Product-Review-Intelligence.git
+cd Product-Review-Intelligence
 python -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -e .
