@@ -5,8 +5,8 @@ Contributions should preserve the repository's evidence-first and security-first
 ## Development setup
 
 ```bash
-git clone https://github.com/AaryaMody1301/Sentiment-Analysis-for-Product-Reviews.git
-cd Sentiment-Analysis-for-Product-Reviews
+git clone https://github.com/AaryaMody1301/Product-Review-Intelligence.git
+cd Product-Review-Intelligence
 python -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"
